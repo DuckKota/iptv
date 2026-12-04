@@ -273,6 +273,8 @@ https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
 http://88.212.15.50/live/test_lovenature/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us" tvg-name="Magnificent Movies Network" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Magnificent Movies Network
 https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
+#EXTINF:-1 tvg-id="MindanowNetwork.ph" tvg-name="Mindanow Network TV" group-title="Philippines" nexus-source="iptv-org-index" nexus-confidence="0.97",Mindanow Network TV
+https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 #EXTINF:-1 tvg-id="MireasaPlus.ro" tvg-name="Mireasa+" group-title="Romania" nexus-source="iptv-org-index" nexus-confidence="0.98",Mireasa+
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
 #EXTINF:-1 tvg-id="MovieSphere.us" tvg-name="MovieSphere CA" group-title="Canada" nexus-source="iptv-org-index" nexus-confidence="0.98",MovieSphere CA
