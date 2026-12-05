@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-05 06:15 UTC**.
+> Last updated **2026-12-05 12:15 UTC**.
 
-10,517 channels with a working stream, out of 31,228 indexed. 13,785 streams responded on the last scan.
+10,517 channels with a working stream, out of 31,230 indexed. 13,785 streams responded on the last scan.
 
 ## Main playlists
 
@@ -273,7 +273,7 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,568 | 2,568 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
+| English | 2,571 | 2,571 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
 | Spanish | 2,381 | 2,381 | `https://DuckKota.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 607 | 607 | `https://DuckKota.github.io/iptv/playlists/language/rus.m3u` |
 | Portuguese | 499 | 499 | `https://DuckKota.github.io/iptv/playlists/language/por.m3u` |
@@ -282,7 +282,7 @@ One playlist per broadcast language.
 | Italian | 345 | 345 | `https://DuckKota.github.io/iptv/playlists/language/ita.m3u` |
 | Hindi | 324 | 324 | `https://DuckKota.github.io/iptv/playlists/language/hin.m3u` |
 | German | 315 | 315 | `https://DuckKota.github.io/iptv/playlists/language/deu.m3u` |
-| Romanian | 257 | 257 | `https://DuckKota.github.io/iptv/playlists/language/ron.m3u` |
+| Romanian | 258 | 258 | `https://DuckKota.github.io/iptv/playlists/language/ron.m3u` |
 | Chinese | 234 | 234 | `https://DuckKota.github.io/iptv/playlists/language/zho.m3u` |
 | Persian | 206 | 206 | `https://DuckKota.github.io/iptv/playlists/language/fas.m3u` |
 | Turkish | 196 | 196 | `https://DuckKota.github.io/iptv/playlists/language/tur.m3u` |
