@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-07 06:16 UTC**.
+> Last updated **2026-12-07 12:16 UTC**.
 
-10,634 channels with a working stream, out of 31,258 indexed. 13,925 streams responded on the last scan.
+10,634 channels with a working stream, out of 31,283 indexed. 13,925 streams responded on the last scan.
 
 ## Main playlists
 
@@ -274,7 +274,7 @@ One playlist per broadcast language.
 | --- | ---: | ---: | --- |
 | English | 2,590 | 2,590 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
 | Spanish | 2,397 | 2,397 | `https://DuckKota.github.io/iptv/playlists/language/spa.m3u` |
-| Russian | 638 | 638 | `https://DuckKota.github.io/iptv/playlists/language/rus.m3u` |
+| Russian | 639 | 639 | `https://DuckKota.github.io/iptv/playlists/language/rus.m3u` |
 | French | 497 | 497 | `https://DuckKota.github.io/iptv/playlists/language/fra.m3u` |
 | Portuguese | 492 | 492 | `https://DuckKota.github.io/iptv/playlists/language/por.m3u` |
 | Arabic | 361 | 361 | `https://DuckKota.github.io/iptv/playlists/language/ara.m3u` |
