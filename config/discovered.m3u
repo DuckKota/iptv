@@ -377,6 +377,8 @@ https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
 https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="Russia" nexus-source="iptv-org-index" nexus-confidence="0.98",Russia-1
 https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="Russia" nexus-source="iptv-org-index" nexus-confidence="0.98",Russia-1
+http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Russia" nexus-source="iptv-org-index" nexus-confidence="0.98",Russia-K
 http://31.148.5.241/kanal_6/index.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro" tvg-name="Sport Extra HD" group-title="Romania" nexus-source="iptv-org-index" nexus-confidence="0.98",Sport Extra HD
