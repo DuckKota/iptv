@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-13 12:16 UTC**.
+> Last updated **2026-12-13 18:15 UTC**.
 
-10,481 channels with a working stream, out of 31,375 indexed. 13,813 streams responded on the last scan.
+10,481 channels with a working stream, out of 31,382 indexed. 13,805 streams responded on the last scan.
 
 ## Main playlists
 
@@ -231,7 +231,7 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,629 | 2,629 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
+| General | 2,639 | 2,639 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,039 | 1,039 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
 | Entertainment | 817 | 817 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 794 | 794 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
@@ -272,8 +272,8 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,576 | 2,576 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
-| Spanish | 2,415 | 2,415 | `https://DuckKota.github.io/iptv/playlists/language/spa.m3u` |
+| English | 2,575 | 2,575 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
+| Spanish | 2,416 | 2,416 | `https://DuckKota.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 550 | 550 | `https://DuckKota.github.io/iptv/playlists/language/rus.m3u` |
 | French | 501 | 501 | `https://DuckKota.github.io/iptv/playlists/language/fra.m3u` |
 | Portuguese | 492 | 492 | `https://DuckKota.github.io/iptv/playlists/language/por.m3u` |
