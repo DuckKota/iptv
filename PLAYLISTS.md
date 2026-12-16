@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-16 00:15 UTC**.
+> Last updated **2026-12-16 06:16 UTC**.
 
-10,578 channels with a working stream, out of 31,389 indexed. 13,831 streams responded on the last scan.
+10,578 channels with a working stream, out of 31,389 indexed. 13,866 streams responded on the last scan.
 
 ## Main playlists
 
@@ -235,10 +235,10 @@ One playlist per category — news, sports, movies, music and so on.
 | General | 2,647 | 2,647 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,041 | 1,041 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
 | Entertainment | 825 | 825 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
-| Religious | 795 | 795 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
+| Religious | 796 | 796 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 765 | 765 | `https://DuckKota.github.io/iptv/playlists/category/music.m3u` |
-| Movies | 642 | 642 | `https://DuckKota.github.io/iptv/playlists/category/movies.m3u` |
-| Sports | 454 | 454 | `https://DuckKota.github.io/iptv/playlists/category/sports.m3u` |
+| Movies | 649 | 649 | `https://DuckKota.github.io/iptv/playlists/category/movies.m3u` |
+| Sports | 455 | 455 | `https://DuckKota.github.io/iptv/playlists/category/sports.m3u` |
 | Kids | 390 | 390 | `https://DuckKota.github.io/iptv/playlists/category/kids.m3u` |
 | Series | 387 | 387 | `https://DuckKota.github.io/iptv/playlists/category/series.m3u` |
 | Documentary | 213 | 213 | `https://DuckKota.github.io/iptv/playlists/category/documentary.m3u` |
