@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-18 12:15 UTC**.
+> Last updated **2026-12-18 18:16 UTC**.
 
-10,581 channels with a working stream, out of 31,500 indexed. 13,949 streams responded on the last scan.
+10,581 channels with a working stream, out of 31,525 indexed. 13,915 streams responded on the last scan.
 
 ## Main playlists
 
@@ -232,16 +232,16 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,637 | 2,637 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
+| General | 2,638 | 2,638 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,049 | 1,049 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
-| Entertainment | 830 | 830 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
+| Entertainment | 835 | 835 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 796 | 796 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 762 | 762 | `https://DuckKota.github.io/iptv/playlists/category/music.m3u` |
-| Movies | 652 | 652 | `https://DuckKota.github.io/iptv/playlists/category/movies.m3u` |
+| Movies | 648 | 648 | `https://DuckKota.github.io/iptv/playlists/category/movies.m3u` |
 | Sports | 471 | 471 | `https://DuckKota.github.io/iptv/playlists/category/sports.m3u` |
-| Kids | 394 | 394 | `https://DuckKota.github.io/iptv/playlists/category/kids.m3u` |
-| Series | 387 | 387 | `https://DuckKota.github.io/iptv/playlists/category/series.m3u` |
-| Documentary | 209 | 209 | `https://DuckKota.github.io/iptv/playlists/category/documentary.m3u` |
+| Kids | 395 | 395 | `https://DuckKota.github.io/iptv/playlists/category/kids.m3u` |
+| Series | 388 | 388 | `https://DuckKota.github.io/iptv/playlists/category/series.m3u` |
+| Documentary | 210 | 210 | `https://DuckKota.github.io/iptv/playlists/category/documentary.m3u` |
 | Education | 195 | 195 | `https://DuckKota.github.io/iptv/playlists/category/education.m3u` |
 | Culture | 193 | 193 | `https://DuckKota.github.io/iptv/playlists/category/culture.m3u` |
 | Legislative | 181 | 181 | `https://DuckKota.github.io/iptv/playlists/category/legislative.m3u` |
