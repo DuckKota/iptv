@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-21 00:15 UTC**.
+> Last updated **2026-12-21 06:16 UTC**.
 
-10,615 channels with a working stream, out of 31,561 indexed. 14,057 streams responded on the last scan.
+10,614 channels with a working stream, out of 31,563 indexed. 13,840 streams responded on the last scan.
 
 ## Main playlists
 
@@ -42,7 +42,7 @@ One playlist per country, best stream per channel.
 | 🇮🇳 India | 782 | 782 | `https://DuckKota.github.io/iptv/playlists/country/in.m3u` |
 | 🇷🇺 Russia | 446 | 446 | `https://DuckKota.github.io/iptv/playlists/country/ru.m3u` |
 | 🇩🇪 Germany | 360 | 360 | `https://DuckKota.github.io/iptv/playlists/country/de.m3u` |
-| 🇮🇹 Italy | 317 | 317 | `https://DuckKota.github.io/iptv/playlists/country/it.m3u` |
+| 🇮🇹 Italy | 316 | 316 | `https://DuckKota.github.io/iptv/playlists/country/it.m3u` |
 | 🇧🇷 Brazil | 277 | 277 | `https://DuckKota.github.io/iptv/playlists/country/br.m3u` |
 | 🇪🇸 Spain | 273 | 273 | `https://DuckKota.github.io/iptv/playlists/country/es.m3u` |
 | 🇩🇴 Dominican Republic | 236 | 236 | `https://DuckKota.github.io/iptv/playlists/country/do.m3u` |
@@ -279,7 +279,7 @@ One playlist per broadcast language.
 | French | 526 | 526 | `https://DuckKota.github.io/iptv/playlists/language/fra.m3u` |
 | Portuguese | 504 | 504 | `https://DuckKota.github.io/iptv/playlists/language/por.m3u` |
 | Arabic | 469 | 469 | `https://DuckKota.github.io/iptv/playlists/language/ara.m3u` |
-| Italian | 375 | 375 | `https://DuckKota.github.io/iptv/playlists/language/ita.m3u` |
+| Italian | 374 | 374 | `https://DuckKota.github.io/iptv/playlists/language/ita.m3u` |
 | Hindi | 324 | 324 | `https://DuckKota.github.io/iptv/playlists/language/hin.m3u` |
 | German | 315 | 315 | `https://DuckKota.github.io/iptv/playlists/language/deu.m3u` |
 | Romanian | 248 | 248 | `https://DuckKota.github.io/iptv/playlists/language/ron.m3u` |
@@ -362,9 +362,9 @@ One playlist per broadcast language.
 | Mandarin Chinese | 7 | 7 | `https://DuckKota.github.io/iptv/playlists/language/cmn.m3u` |
 | Kinyarwanda | 7 | 7 | `https://DuckKota.github.io/iptv/playlists/language/kin.m3u` |
 | Maithili | 7 | 7 | `https://DuckKota.github.io/iptv/playlists/language/mai.m3u` |
+| Hausa | 6 | 6 | `https://DuckKota.github.io/iptv/playlists/language/hau.m3u` |
 | Montenegrin | 6 | 6 | `https://DuckKota.github.io/iptv/playlists/language/cnr.m3u` |
 | Wolof | 5 | 5 | `https://DuckKota.github.io/iptv/playlists/language/wol.m3u` |
-| Hausa | 5 | 5 | `https://DuckKota.github.io/iptv/playlists/language/hau.m3u` |
 | Lingala | 5 | 5 | `https://DuckKota.github.io/iptv/playlists/language/lin.m3u` |
 | Afrikaans | 5 | 5 | `https://DuckKota.github.io/iptv/playlists/language/afr.m3u` |
 | Javanese | 5 | 5 | `https://DuckKota.github.io/iptv/playlists/language/jav.m3u` |
@@ -381,6 +381,7 @@ One playlist per broadcast language.
 | Yoruba | 3 | 3 | `https://DuckKota.github.io/iptv/playlists/language/yor.m3u` |
 | Fulah | 3 | 3 | `https://DuckKota.github.io/iptv/playlists/language/ful.m3u` |
 | Maori | 3 | 3 | `https://DuckKota.github.io/iptv/playlists/language/mri.m3u` |
+| Zarma | 3 | 3 | `https://DuckKota.github.io/iptv/playlists/language/dje.m3u` |
 | Standard Arabic | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/arb.m3u` |
 | fre | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/fre.m3u` |
 | Gaelic | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/gla.m3u` |
@@ -400,7 +401,6 @@ One playlist per broadcast language.
 | Tachelhit | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/shi.m3u` |
 | Central Atlas Tamazight | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/tzm.m3u` |
 | Tarifit | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/rif.m3u` |
-| Zarma | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/dje.m3u` |
 | Tamashek | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/tmh.m3u` |
 | Chiga | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/cgg.m3u` |
 | Tooro | 2 | 2 | `https://DuckKota.github.io/iptv/playlists/language/ttj.m3u` |
