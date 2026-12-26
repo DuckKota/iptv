@@ -483,6 +483,8 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u
 http://168.228.44.241:9997/play/a09d/index.m3u8
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 tvg-id="Volgograd24.ru" tvg-name="Volgograd 24" group-title="Russia" nexus-source="iptv-org-index" nexus-confidence="0.98",Volgograd 24
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen Wuppertal" group-title="Germany" nexus-source="iptv-org-index" nexus-confidence="0.98",WDR Fernsehen Wuppertal
 https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen Siegen" group-title="Germany" nexus-source="iptv-org-index" nexus-confidence="0.98",WDR Fernsehen Siegen
