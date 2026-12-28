@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-27 18:16 UTC**.
+> Last updated **2026-12-28 00:16 UTC**.
 
-10,496 channels with a working stream, out of 31,594 indexed. 14,062 streams responded on the last scan.
+10,492 channels with a working stream, out of 31,590 indexed. 14,062 streams responded on the last scan.
 
 ## Main playlists
 
@@ -38,7 +38,7 @@ One playlist per country, best stream per channel.
 
 | Country | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| 🇺🇸 United States | 1,738 | 1,738 | `https://DuckKota.github.io/iptv/playlists/country/us.m3u` |
+| 🇺🇸 United States | 1,735 | 1,735 | `https://DuckKota.github.io/iptv/playlists/country/us.m3u` |
 | 🇮🇳 India | 789 | 789 | `https://DuckKota.github.io/iptv/playlists/country/in.m3u` |
 | 🇷🇺 Russia | 422 | 422 | `https://DuckKota.github.io/iptv/playlists/country/ru.m3u` |
 | 🇩🇪 Germany | 357 | 357 | `https://DuckKota.github.io/iptv/playlists/country/de.m3u` |
@@ -61,7 +61,7 @@ One playlist per country, best stream per channel.
 | 🇺🇦 Ukraine | 137 | 137 | `https://DuckKota.github.io/iptv/playlists/country/ua.m3u` |
 | 🇨🇴 Colombia | 132 | 132 | `https://DuckKota.github.io/iptv/playlists/country/co.m3u` |
 | 🇮🇩 Indonesia | 131 | 131 | `https://DuckKota.github.io/iptv/playlists/country/id.m3u` |
-| 🇨🇦 Canada | 129 | 129 | `https://DuckKota.github.io/iptv/playlists/country/ca.m3u` |
+| 🇨🇦 Canada | 128 | 128 | `https://DuckKota.github.io/iptv/playlists/country/ca.m3u` |
 | 🇵🇱 Poland | 120 | 120 | `https://DuckKota.github.io/iptv/playlists/country/pl.m3u` |
 | 🇮🇷 Iran | 118 | 118 | `https://DuckKota.github.io/iptv/playlists/country/ir.m3u` |
 | 🇻🇳 Vietnam | 102 | 102 | `https://DuckKota.github.io/iptv/playlists/country/vn.m3u` |
@@ -233,18 +233,18 @@ One playlist per category — news, sports, movies, music and so on.
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
 | General | 2,621 | 2,621 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
-| News | 1,028 | 1,028 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
+| News | 1,026 | 1,026 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
 | Entertainment | 848 | 848 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 792 | 792 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 758 | 758 | `https://DuckKota.github.io/iptv/playlists/category/music.m3u` |
 | Movies | 662 | 662 | `https://DuckKota.github.io/iptv/playlists/category/movies.m3u` |
-| Sports | 476 | 476 | `https://DuckKota.github.io/iptv/playlists/category/sports.m3u` |
+| Sports | 475 | 475 | `https://DuckKota.github.io/iptv/playlists/category/sports.m3u` |
 | Kids | 393 | 393 | `https://DuckKota.github.io/iptv/playlists/category/kids.m3u` |
 | Series | 388 | 388 | `https://DuckKota.github.io/iptv/playlists/category/series.m3u` |
 | Documentary | 206 | 206 | `https://DuckKota.github.io/iptv/playlists/category/documentary.m3u` |
 | Culture | 193 | 193 | `https://DuckKota.github.io/iptv/playlists/category/culture.m3u` |
 | Education | 193 | 193 | `https://DuckKota.github.io/iptv/playlists/category/education.m3u` |
-| Legislative | 178 | 178 | `https://DuckKota.github.io/iptv/playlists/category/legislative.m3u` |
+| Legislative | 177 | 177 | `https://DuckKota.github.io/iptv/playlists/category/legislative.m3u` |
 | Lifestyle | 155 | 155 | `https://DuckKota.github.io/iptv/playlists/category/lifestyle.m3u` |
 | Comedy | 145 | 145 | `https://DuckKota.github.io/iptv/playlists/category/comedy.m3u` |
 | Animation | 135 | 135 | `https://DuckKota.github.io/iptv/playlists/category/animation.m3u` |
@@ -273,7 +273,7 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,598 | 2,598 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
+| English | 2,594 | 2,594 | `https://DuckKota.github.io/iptv/playlists/language/eng.m3u` |
 | Spanish | 2,404 | 2,404 | `https://DuckKota.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 522 | 522 | `https://DuckKota.github.io/iptv/playlists/language/rus.m3u` |
 | French | 521 | 521 | `https://DuckKota.github.io/iptv/playlists/language/fra.m3u` |
