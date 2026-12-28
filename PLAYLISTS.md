@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-28 12:16 UTC**.
+> Last updated **2026-12-28 18:16 UTC**.
 
-10,188 channels with a working stream, out of 31,590 indexed. 13,655 streams responded on the last scan.
+10,188 channels with a working stream, out of 31,590 indexed. 13,672 streams responded on the last scan.
 
 ## Main playlists
 
@@ -231,7 +231,7 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,592 | 2,592 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
+| General | 2,594 | 2,594 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,015 | 1,015 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
 | Entertainment | 817 | 817 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 787 | 787 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
