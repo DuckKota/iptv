@@ -119,6 +119,8 @@ https://bloomberg.com/media-manifest/streams/politics.m3u8
 https://bloomberg.com/media-manifest/streams/eu.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV EMEA Live Event" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Bloomberg TV EMEA Live Event
 https://bloomberg.com/media-manifest/streams/eu-event.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV Asia Live Event" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Bloomberg TV Asia Live Event
+https://bloomberg.com/media-manifest/streams/asia-event.m3u8
 #EXTINF:-1 tvg-id="Canal10Goya.ar" tvg-name="Canal 10 Goya" group-title="Argentina" nexus-source="iptv-org-index" nexus-confidence="0.98",Canal 10 Goya
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 #EXTINF:-1 tvg-id="Canal20VillaMaria.ar" tvg-name="Canal 20 Villa Maria" group-title="Argentina" nexus-source="iptv-org-index" nexus-confidence="0.98",Canal 20 Villa Maria
