@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-29 18:16 UTC**.
+> Last updated **2026-12-30 00:16 UTC**.
 
-10,197 channels with a working stream, out of 31,596 indexed. 12,082 streams responded on the last scan.
+10,197 channels with a working stream, out of 31,610 indexed. 12,082 streams responded on the last scan.
 
 ## Main playlists
 
@@ -231,11 +231,11 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,593 | 2,593 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
-| News | 1,017 | 1,017 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
+| General | 2,592 | 2,592 | `https://DuckKota.github.io/iptv/playlists/category/general.m3u` |
+| News | 1,018 | 1,018 | `https://DuckKota.github.io/iptv/playlists/category/news.m3u` |
 | Entertainment | 822 | 822 | `https://DuckKota.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 792 | 792 | `https://DuckKota.github.io/iptv/playlists/category/religious.m3u` |
-| Music | 755 | 755 | `https://DuckKota.github.io/iptv/playlists/category/music.m3u` |
+| Music | 756 | 756 | `https://DuckKota.github.io/iptv/playlists/category/music.m3u` |
 | Movies | 617 | 617 | `https://DuckKota.github.io/iptv/playlists/category/movies.m3u` |
 | Sports | 397 | 397 | `https://DuckKota.github.io/iptv/playlists/category/sports.m3u` |
 | Series | 371 | 371 | `https://DuckKota.github.io/iptv/playlists/category/series.m3u` |
@@ -255,7 +255,7 @@ One playlist per category — news, sports, movies, music and so on.
 | Cooking | 52 | 52 | `https://DuckKota.github.io/iptv/playlists/category/cooking.m3u` |
 | Family | 47 | 47 | `https://DuckKota.github.io/iptv/playlists/category/family.m3u` |
 | Public | 42 | 42 | `https://DuckKota.github.io/iptv/playlists/category/public.m3u` |
-| Auto | 31 | 31 | `https://DuckKota.github.io/iptv/playlists/category/auto.m3u` |
+| Auto | 32 | 32 | `https://DuckKota.github.io/iptv/playlists/category/auto.m3u` |
 | Science | 23 | 23 | `https://DuckKota.github.io/iptv/playlists/category/science.m3u` |
 | Weather | 16 | 16 | `https://DuckKota.github.io/iptv/playlists/category/weather.m3u` |
 | Relax | 13 | 13 | `https://DuckKota.github.io/iptv/playlists/category/relax.m3u` |
@@ -282,7 +282,7 @@ One playlist per broadcast language.
 | Hindi | 330 | 330 | `https://DuckKota.github.io/iptv/playlists/language/hin.m3u` |
 | German | 304 | 304 | `https://DuckKota.github.io/iptv/playlists/language/deu.m3u` |
 | Chinese | 252 | 252 | `https://DuckKota.github.io/iptv/playlists/language/zho.m3u` |
-| Romanian | 249 | 249 | `https://DuckKota.github.io/iptv/playlists/language/ron.m3u` |
+| Romanian | 250 | 250 | `https://DuckKota.github.io/iptv/playlists/language/ron.m3u` |
 | Turkish | 181 | 181 | `https://DuckKota.github.io/iptv/playlists/language/tur.m3u` |
 | Dutch | 180 | 180 | `https://DuckKota.github.io/iptv/playlists/language/nld.m3u` |
 | Persian | 178 | 178 | `https://DuckKota.github.io/iptv/playlists/language/fas.m3u` |
