@@ -61,6 +61,12 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsocbreaking-on
 https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC KXXV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC KXXV
 https://amg01438-amg01438c28-vizio-us-10893.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
+#EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC KTRK-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC KTRK-TV
+https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC WFTS-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC WFTS-TV
+https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera English HD" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Al Jazeera English HD
 http://stream.mcquack.net/131/index.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV Portuguese" group-title="Brazil" nexus-source="iptv-org-index" nexus-confidence="0.98",Angel TV Portuguese
@@ -99,6 +105,8 @@ http://45.5.117.57:8900/play/a058/index.m3u8
 http://88.212.15.17/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth Hungary" group-title="Hungary" nexus-source="iptv-org-index" nexus-confidence="0.98",BBC Earth Hungary
 http://88.212.7.14/live/bbce_hun/index.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth Turkiye" group-title="Turkiye" nexus-source="iptv-org-index" nexus-confidence="0.98",BBC Earth Turkiye
+https://one.st23.lol/hls/bbc/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News Latin America" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",BBC News Latin America
 http://138.121.15.230:9002/BBC-NEWS/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News South Asia" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",BBC News South Asia
@@ -159,6 +167,16 @@ https://amg01438-amg01438c24-vizio-us-10860.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c39-vizio-us-10910.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS WHIO-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS WHIO-TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-whiobreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS KRTV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS KRTV
+https://amg01438-amg01438c36-vizio-us-10859.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS KWCH-DT" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS KWCH-DT
+https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS WBTV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS WBTV
+https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS WOIO" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS WOIO
+https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS WTVF" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS WTVF
+https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One (Russia) Europa" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Channel One (Russia) Europa
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-id="DAZNF1.uk" tvg-name="DAZN F1" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.98",DAZN F1
@@ -269,6 +287,12 @@ https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-
 https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox (United States) WDRB" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Fox (United States) WDRB
 https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox KTVU" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Fox KTVU
+https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox WFLD" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Fox WFLD
+https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox WOFL" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Fox WOFL
+https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24 Spanish" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.98",France 24 Spanish
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="France" nexus-source="iptv-org-index" nexus-confidence="0.98",France 24
@@ -343,6 +367,14 @@ https://amg00312-amg00312c45-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC WTMJ-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",NBC WTMJ-TV
 https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC KNSD" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",NBC KNSD
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/85a43b7d-9bec-4ab5-85a6-6d4a02b6c733/4.m3u8
+#EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC KNBC" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",NBC KNBC
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8
+#EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC WNBC" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",NBC WNBC
+https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/29b94913-6f38-4c8e-bc25-5dad02d3276f/4.m3u8
+#EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC WWBT" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",NBC WWBT
+https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="Newsmax2.us" tvg-name="Newsmax 2 KPVM-LD" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Newsmax 2 KPVM-LD
 https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8
 #EXTINF:-1 tvg-id="Nosey.us" tvg-name="Nosey UK" group-title="United Kingdom" nexus-source="iptv-org-index" nexus-confidence="0.98",Nosey UK
